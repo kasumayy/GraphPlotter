@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="GraphPlotter/GraphPlotter.vcxproj" Id="449b9e34-03cf-4abd-8f45-e8f6af054a1a" />
+</Solution>
