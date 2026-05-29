@@ -14,4 +14,5 @@ sin(x)
 
 - [ ] Function expression rendered in window in LateX form
 - [ ] remove a function already plotted
-- [x] Add multiple functions in the same grid 
+- [ ] displaying function points at mouse's location
+- [x] Add multiple functions in the same grid
