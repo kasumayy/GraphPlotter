@@ -12,7 +12,6 @@ sin(x)
 
 ## Features planning to add
 
-- [ ] Function evaluations done on the GPU
 - [ ] Function expression rendered in window in LateX form
-- [ ] Add multiple functions in the same grid 
-- [ ] (maybe) feature to choose either cartesian or polar coordinate plotting
+- [ ] remove a function already plotted
+- [x] Add multiple functions in the same grid 
