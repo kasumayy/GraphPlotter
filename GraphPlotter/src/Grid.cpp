@@ -5,7 +5,7 @@
 #define y_start -5
 #define y_end 5
 #define x_end 10
-#define stepsize 0.01
+#define stepsize 0.0001
 #define thickness 2
 
 void draw_grid_coord(SDL_Surface* surface, double x, double y , Uint32 color) {
@@ -27,14 +27,15 @@ void draw_grid(SDL_Surface* surface) {
 
 	}
 
-	SDL_Rect ay_pixel;
 	for (double y = y_start; y < y_end; y += stepsize / 100) {
 		//SDL_Rect y_ax = { 0,y,thickness,thickness };
 		draw_grid_coord(surface, 0, y, grey);
 	}
 }
 
-void draw_expression(SDL_Surface* surface, std::string_view expr) {
+
+
+bool draw_expression(SDL_Surface * surface, std::string_view expr, Uint32 Color) {
 	// Store variable names and pointers.
 	double x = x_start;
 	te_parser tep;
@@ -46,18 +47,22 @@ void draw_expression(SDL_Surface* surface, std::string_view expr) {
 	{
 		for (x; x < x_end; x += stepsize) {
 			double y = tep.evaluate();
-			std::cout << y << std::endl;
+			//std::cout << y << std::endl;
 			//SDL_Rect rect = {x,y,2,2};
-			draw_grid_coord(surface, x,y, 0xFFFFFF);
+			draw_grid_coord(surface, x, y, Color);
 		}
 		// Will use the previously used expression, returns 5.
 		//const double h1 = tep.evaluate();
 		//std::cout << h1 << std::endl;
-
+		return true;
 	}
 	else
 	{
 		std::cout << "Parse error at " <<
 			std::to_string(tep.get_last_error_position()) << "\n";
 	}
+	return false;
+}
+
+void mouse_coordinates() {
 }

@@ -11,5 +11,6 @@
   <ItemGroup>
     <ClInclude Include="src\tinyexpr.h" />
     <ClInclude Include="src\Grid.h" />
+    <ClInclude Include="src\stb_image.h" />
   </ItemGroup>
 </Project>
